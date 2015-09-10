@@ -2,4 +2,6 @@
 FileImputStrem -> Utilizado para fazer a abertura de arquivos.
 
 ## Progress Bar
-`public class Exemplo extends Thread `
+`public class Exemplo extends Thread {
+
+}`
