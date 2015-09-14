@@ -7,3 +7,4 @@
 
 :8ball: finally -> Se adicionado pode ser utilizado como tratamento de erros default, ou seja, vai ser executado com ou sem exception, sempre será executado.
 
+* Para tratar o erro, existem duas formas:  repassar o erro através da cláusula throws, ou tratá-lo através do bloco try/catch.
